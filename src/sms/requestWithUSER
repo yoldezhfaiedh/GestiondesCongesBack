@@ -1,0 +1,8 @@
+import { Request } from 'express';
+import { User } from '../users/models/users.models';
+
+interface RequestWithUser extends Request {
+  user: User; // This assumes you have a User model defined somewhere
+}
+
+export default RequestWithUser;
